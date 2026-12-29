@@ -5,7 +5,7 @@
 [![tests](https://github.com/itsobai07/approve/actions/workflows/test.yml/badge.svg)](https://github.com/itsobai07/approve/actions/workflows/test.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-<p align="center"><img src="docs/images/demo.png" alt="The studio with two pieces of work and their answers. In front of it, two phones: a client page in Arabic with two buttons, and an English one where the poster has been stamped Approved." width="100%"></p>
+<p align="center"><img src="docs/images/approve.webp" alt="Five versions of the same poster float among chat messages. Then a phone shows one of them with two buttons, Approve and Change this. A stamp comes down: Approved." width="100%"></p>
 
 "The second one, but with the old colour." It was somewhere in WhatsApp, a week ago. Which one was the second one?
 
