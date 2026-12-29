@@ -1,11 +1,11 @@
 # approve
 
+![Two small robots stand at a leaning tower of paper. The stacks are labelled final, final 2, FINAL, final final. Then there is one poster and two buttons. The client presses the green one, and the poster is stamped.](docs/images/approve.webp)
+
 **Send a client one link. They press *Approve*, or write what to change.**
 
 [![tests](https://github.com/itsobai07/approve/actions/workflows/test.yml/badge.svg)](https://github.com/itsobai07/approve/actions/workflows/test.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
-<p align="center"><img src="docs/images/approve.webp" alt="Five versions of the same poster float among chat messages. Then a phone shows one of them with two buttons, Approve and Change this. A stamp comes down: Approved." width="100%"></p>
 
 "The second one, but with the old colour." It was somewhere in WhatsApp, a week ago. Which one was the second one?
 
@@ -15,7 +15,7 @@ approve keeps that conversation next to the work. You upload a poster, a video, 
 - **Runs on your own free Cloudflare account**, so nobody else keeps your clients' files
 - **No dependencies**, no build step, about 400 lines. It works without scripts in the browser
 
-## Set it up
+## Quick start
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/itsobai07/approve)
 
