@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "approve",
+  "main": "src/index.js",
+  "compatibility_date": "2026-05-01",
+  "assets": { "directory": "public" },
+  // Both are created for you on the first deploy.
+  "d1_databases": [{ "binding": "DB" }],
+  "kv_namespaces": [{ "binding": "FILES" }],
+  // Shown at the top of the page your client sees.
+  "vars": { "STUDIO": "" }
+}

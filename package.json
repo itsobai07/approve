@@ -1,0 +1,23 @@
+{
+  "name": "approve",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Send a client one link. They press Approve, or write what to change.",
+  "homepage": "https://github.com/itsobai07/approve",
+  "author": "Obai Al Samman (https://obai-sy.com)",
+  "license": "MIT",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test"
+  },
+  "devDependencies": { "wrangler": "^4.92.0" },
+  "cloudflare": {
+    "bindings": {
+      "PASSWORD": { "description": "The password for your studio, at least 10 characters. Choose a new one that you use nowhere else." },
+      "STUDIO": { "description": "Your name or your studio's, shown to the client. Can stay empty." }
+    }
+  }
+}
